@@ -161,18 +161,3 @@ Arguments :
 
 Configuration :
 - `start_image_number`, `end_image_number`, `zoom`, `circle_radius` se reglent directement dans le fichier.
-
-## Git
-
-Tu peux maintenant faire un `git add .` sans embarquer les donnees locales et les poids de modeles.
-
-Avant un push, verifie quand meme :
-
-```bash
-git status
-```
-
-Si un jour tu veux partager les datasets ou les poids, ne les mets pas dans le depot principal par defaut :
-- utilise plutot Git LFS,
-- ou un stockage externe,
-- ou une release separee.

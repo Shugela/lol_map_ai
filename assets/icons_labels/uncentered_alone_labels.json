@@ -1,0 +1,802 @@
+[
+    {
+        "image": "training_images/10.bmp",
+        "x": 178,
+        "y": 94,
+        "icon_x": 15,
+        "icon_y": 17,
+        "radius": 32
+    },
+    {
+        "image": "training_images/1007.bmp",
+        "x": 42,
+        "y": 13,
+        "icon_x": 15,
+        "icon_y": 13,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1008.bmp",
+        "x": 84,
+        "y": 12,
+        "icon_x": 33,
+        "icon_y": 15,
+        "radius": 30
+    },
+    {
+        "image": "training_images/1015.bmp",
+        "x": 50,
+        "y": 54,
+        "icon_x": 32,
+        "icon_y": 22,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1016.bmp",
+        "x": 9,
+        "y": 28,
+        "icon_x": 12,
+        "icon_y": 16,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1017.bmp",
+        "x": 108,
+        "y": 109,
+        "icon_x": 22,
+        "icon_y": 14,
+        "radius": 26
+    },
+    {
+        "image": "training_images/1024.bmp",
+        "x": 189,
+        "y": 29,
+        "icon_x": 33,
+        "icon_y": 30,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1034.bmp",
+        "x": 90,
+        "y": 103,
+        "icon_x": 25,
+        "icon_y": 35,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1040.bmp",
+        "x": 70,
+        "y": 128,
+        "icon_x": 36,
+        "icon_y": 13,
+        "radius": 30
+    },
+    {
+        "image": "training_images/1041.bmp",
+        "x": 104,
+        "y": 78,
+        "icon_x": 32,
+        "icon_y": 34,
+        "radius": 30
+    },
+    {
+        "image": "training_images/1048.bmp",
+        "x": 122,
+        "y": 198,
+        "icon_x": 14,
+        "icon_y": 36,
+        "radius": 30
+    },
+    {
+        "image": "training_images/1050.bmp",
+        "x": 74,
+        "y": 154,
+        "icon_x": 24,
+        "icon_y": 12,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1051.bmp",
+        "x": 174,
+        "y": 23,
+        "icon_x": 36,
+        "icon_y": 30,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1052.bmp",
+        "x": 191,
+        "y": 97,
+        "icon_x": 13,
+        "icon_y": 32,
+        "radius": 30
+    },
+    {
+        "image": "training_images/1053.bmp",
+        "x": 11,
+        "y": 121,
+        "icon_x": 14,
+        "icon_y": 12,
+        "radius": 30
+    },
+    {
+        "image": "training_images/1055.bmp",
+        "x": 147,
+        "y": 129,
+        "icon_x": 26,
+        "icon_y": 35,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1057.bmp",
+        "x": 62,
+        "y": 6,
+        "icon_x": 13,
+        "icon_y": 12,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1058.bmp",
+        "x": 193,
+        "y": 179,
+        "icon_x": 34,
+        "icon_y": 34,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1084.bmp",
+        "x": 100,
+        "y": 199,
+        "icon_x": 23,
+        "icon_y": 34,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1087.bmp",
+        "x": 8,
+        "y": 48,
+        "icon_x": 15,
+        "icon_y": 23,
+        "radius": 30
+    },
+    {
+        "image": "training_images/1089.bmp",
+        "x": 157,
+        "y": 72,
+        "icon_x": 12,
+        "icon_y": 14,
+        "radius": 28
+    },
+    {
+        "image": "training_images/109.bmp",
+        "x": 42,
+        "y": 12,
+        "icon_x": 33,
+        "icon_y": 16,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1090.bmp",
+        "x": 144,
+        "y": 67,
+        "icon_x": 13,
+        "icon_y": 37,
+        "radius": 28
+    },
+    {
+        "image": "training_images/1091.bmp",
+        "x": 82,
+        "y": 117,
+        "icon_x": 20,
+        "icon_y": 34,
+        "radius": 30
+    },
+    {
+        "image": "training_images/1092.bmp",
+        "x": 57,
+        "y": 8,
+        "icon_x": 34,
+        "icon_y": 13,
+        "radius": 28
+    },
+    {
+        "image": "training_images/11.bmp",
+        "x": 100,
+        "y": 107,
+        "icon_x": 33,
+        "icon_y": 17,
+        "radius": 30
+    },
+    {
+        "image": "training_images/122.bmp",
+        "x": 116,
+        "y": 30,
+        "icon_x": 16,
+        "icon_y": 22,
+        "radius": 28
+    },
+    {
+        "image": "training_images/123.bmp",
+        "x": 162,
+        "y": 33,
+        "icon_x": 37,
+        "icon_y": 29,
+        "radius": 28
+    },
+    {
+        "image": "training_images/128.bmp",
+        "x": 198,
+        "y": 75,
+        "icon_x": 34,
+        "icon_y": 28,
+        "radius": 28
+    },
+    {
+        "image": "training_images/130.bmp",
+        "x": 114,
+        "y": 81,
+        "icon_x": 20,
+        "icon_y": 35,
+        "radius": 28
+    },
+    {
+        "image": "training_images/131.bmp",
+        "x": 107,
+        "y": 84,
+        "icon_x": 34,
+        "icon_y": 28,
+        "radius": 30
+    },
+    {
+        "image": "training_images/132.bmp",
+        "x": 74,
+        "y": 118,
+        "icon_x": 35,
+        "icon_y": 15,
+        "radius": 28
+    },
+    {
+        "image": "training_images/208.bmp",
+        "x": 106,
+        "y": 200,
+        "icon_x": 36,
+        "icon_y": 35,
+        "radius": 28
+    },
+    {
+        "image": "training_images/21.bmp",
+        "x": 121,
+        "y": 90,
+        "icon_x": 19,
+        "icon_y": 31,
+        "radius": 30
+    },
+    {
+        "image": "training_images/210.bmp",
+        "x": 19,
+        "y": 15,
+        "icon_x": 14,
+        "icon_y": 34,
+        "radius": 28
+    },
+    {
+        "image": "training_images/212.bmp",
+        "x": 11,
+        "y": 42,
+        "icon_x": 13,
+        "icon_y": 19,
+        "radius": 26
+    },
+    {
+        "image": "training_images/232.bmp",
+        "x": 101,
+        "y": 119,
+        "icon_x": 14,
+        "icon_y": 14,
+        "radius": 28
+    },
+    {
+        "image": "training_images/246.bmp",
+        "x": 154,
+        "y": 175,
+        "icon_x": 21,
+        "icon_y": 33,
+        "radius": 28
+    },
+    {
+        "image": "training_images/249.bmp",
+        "x": 47,
+        "y": 163,
+        "icon_x": 13,
+        "icon_y": 32,
+        "radius": 28
+    },
+    {
+        "image": "training_images/250.bmp",
+        "x": 171,
+        "y": 179,
+        "icon_x": 27,
+        "icon_y": 35,
+        "radius": 28
+    },
+    {
+        "image": "training_images/293.bmp",
+        "x": 9,
+        "y": 44,
+        "icon_x": 13,
+        "icon_y": 19,
+        "radius": 28
+    },
+    {
+        "image": "training_images/296.bmp",
+        "x": 90,
+        "y": 97,
+        "icon_x": 35,
+        "icon_y": 27,
+        "radius": 28
+    },
+    {
+        "image": "training_images/297.bmp",
+        "x": 201,
+        "y": 47,
+        "icon_x": 35,
+        "icon_y": 33,
+        "radius": 30
+    },
+    {
+        "image": "training_images/309.bmp",
+        "x": 135,
+        "y": 84,
+        "icon_x": 20,
+        "icon_y": 13,
+        "radius": 28
+    },
+    {
+        "image": "training_images/31.bmp",
+        "x": 86,
+        "y": 114,
+        "icon_x": 32,
+        "icon_y": 13,
+        "radius": 30
+    },
+    {
+        "image": "training_images/310.bmp",
+        "x": 195,
+        "y": 120,
+        "icon_x": 35,
+        "icon_y": 15,
+        "radius": 28
+    },
+    {
+        "image": "training_images/353.bmp",
+        "x": 195,
+        "y": 163,
+        "icon_x": 27,
+        "icon_y": 34,
+        "radius": 34
+    },
+    {
+        "image": "training_images/354.bmp",
+        "x": 2,
+        "y": 127,
+        "icon_x": 15,
+        "icon_y": 23,
+        "radius": 34
+    },
+    {
+        "image": "training_images/368.bmp",
+        "x": 160,
+        "y": 194,
+        "icon_x": 34,
+        "icon_y": 26,
+        "radius": 34
+    },
+    {
+        "image": "training_images/369.bmp",
+        "x": 104,
+        "y": 107,
+        "icon_x": 15,
+        "icon_y": 21,
+        "radius": 32
+    },
+    {
+        "image": "training_images/37.bmp",
+        "x": 141,
+        "y": 96,
+        "icon_x": 13,
+        "icon_y": 14,
+        "radius": 28
+    },
+    {
+        "image": "training_images/418.bmp",
+        "x": 84,
+        "y": 157,
+        "icon_x": 13,
+        "icon_y": 30,
+        "radius": 32
+    },
+    {
+        "image": "training_images/419.bmp",
+        "x": 70,
+        "y": 5,
+        "icon_x": 15,
+        "icon_y": 19,
+        "radius": 34
+    },
+    {
+        "image": "training_images/42.bmp",
+        "x": 94,
+        "y": 46,
+        "icon_x": 31,
+        "icon_y": 16,
+        "radius": 30
+    },
+    {
+        "image": "training_images/457.bmp",
+        "x": 4,
+        "y": 98,
+        "icon_x": 15,
+        "icon_y": 26,
+        "radius": 32
+    },
+    {
+        "image": "training_images/458.bmp",
+        "x": 5,
+        "y": 45,
+        "icon_x": 16,
+        "icon_y": 21,
+        "radius": 34
+    },
+    {
+        "image": "training_images/46.bmp",
+        "x": 58,
+        "y": 65,
+        "icon_x": 16,
+        "icon_y": 15,
+        "radius": 32
+    },
+    {
+        "image": "training_images/48.bmp",
+        "x": 118,
+        "y": 99,
+        "icon_x": 19,
+        "icon_y": 17,
+        "radius": 30
+    },
+    {
+        "image": "training_images/481.bmp",
+        "x": 132,
+        "y": 50,
+        "icon_x": 19,
+        "icon_y": 15,
+        "radius": 34
+    },
+    {
+        "image": "training_images/482.bmp",
+        "x": 114,
+        "y": 97,
+        "icon_x": 23,
+        "icon_y": 15,
+        "radius": 32
+    },
+    {
+        "image": "training_images/513.bmp",
+        "x": 123,
+        "y": 179,
+        "icon_x": 26,
+        "icon_y": 33,
+        "radius": 32
+    },
+    {
+        "image": "training_images/514.bmp",
+        "x": 54,
+        "y": 84,
+        "icon_x": 14,
+        "icon_y": 21,
+        "radius": 32
+    },
+    {
+        "image": "training_images/540.bmp",
+        "x": 29,
+        "y": 163,
+        "icon_x": 31,
+        "icon_y": 31,
+        "radius": 34
+    },
+    {
+        "image": "training_images/553.bmp",
+        "x": 97,
+        "y": 93,
+        "icon_x": 35,
+        "icon_y": 27,
+        "radius": 30
+    },
+    {
+        "image": "training_images/57.bmp",
+        "x": 198,
+        "y": 84,
+        "icon_x": 34,
+        "icon_y": 28,
+        "radius": 32
+    },
+    {
+        "image": "training_images/571.bmp",
+        "x": 95,
+        "y": 86,
+        "icon_x": 35,
+        "icon_y": 35,
+        "radius": 26
+    },
+    {
+        "image": "training_images/575.bmp",
+        "x": 21,
+        "y": 29,
+        "icon_x": 15,
+        "icon_y": 20,
+        "radius": 28
+    },
+    {
+        "image": "training_images/58.bmp",
+        "x": 177,
+        "y": 167,
+        "icon_x": 17,
+        "icon_y": 14,
+        "radius": 30
+    },
+    {
+        "image": "training_images/583.bmp",
+        "x": 160,
+        "y": 12,
+        "icon_x": 20,
+        "icon_y": 13,
+        "radius": 28
+    },
+    {
+        "image": "training_images/6.bmp",
+        "x": 175,
+        "y": 121,
+        "icon_x": 19,
+        "icon_y": 15,
+        "radius": 30
+    },
+    {
+        "image": "training_images/649.bmp",
+        "x": 66,
+        "y": 10,
+        "icon_x": 25,
+        "icon_y": 12,
+        "radius": 28
+    },
+    {
+        "image": "training_images/65.bmp",
+        "x": 156,
+        "y": 48,
+        "icon_x": 33,
+        "icon_y": 19,
+        "radius": 30
+    },
+    {
+        "image": "training_images/654.bmp",
+        "x": 8,
+        "y": 117,
+        "icon_x": 13,
+        "icon_y": 29,
+        "radius": 28
+    },
+    {
+        "image": "training_images/659.bmp",
+        "x": 5,
+        "y": 82,
+        "icon_x": 13,
+        "icon_y": 24,
+        "radius": 28
+    },
+    {
+        "image": "training_images/66.bmp",
+        "x": 101,
+        "y": 102,
+        "icon_x": 15,
+        "icon_y": 35,
+        "radius": 28
+    },
+    {
+        "image": "training_images/660.bmp",
+        "x": 12,
+        "y": 43,
+        "icon_x": 12,
+        "icon_y": 20,
+        "radius": 28
+    },
+    {
+        "image": "training_images/676.bmp",
+        "x": 100,
+        "y": 111,
+        "icon_x": 25,
+        "icon_y": 35,
+        "radius": 30
+    },
+    {
+        "image": "training_images/688.bmp",
+        "x": 62,
+        "y": 126,
+        "icon_x": 33,
+        "icon_y": 20,
+        "radius": 28
+    },
+    {
+        "image": "training_images/691.bmp",
+        "x": 16,
+        "y": 30,
+        "icon_x": 14,
+        "icon_y": 14,
+        "radius": 28
+    },
+    {
+        "image": "training_images/700.bmp",
+        "x": 113,
+        "y": 105,
+        "icon_x": 24,
+        "icon_y": 13,
+        "radius": 28
+    },
+    {
+        "image": "training_images/72.bmp",
+        "x": 137,
+        "y": 74,
+        "icon_x": 18,
+        "icon_y": 32,
+        "radius": 32
+    },
+    {
+        "image": "training_images/723.bmp",
+        "x": 9,
+        "y": 43,
+        "icon_x": 13,
+        "icon_y": 20,
+        "radius": 28
+    },
+    {
+        "image": "training_images/728.bmp",
+        "x": 55,
+        "y": 39,
+        "icon_x": 22,
+        "icon_y": 15,
+        "radius": 28
+    },
+    {
+        "image": "training_images/755.bmp",
+        "x": 90,
+        "y": 105,
+        "icon_x": 34,
+        "icon_y": 22,
+        "radius": 28
+    },
+    {
+        "image": "training_images/773.bmp",
+        "x": 7,
+        "y": 37,
+        "icon_x": 16,
+        "icon_y": 25,
+        "radius": 28
+    },
+    {
+        "image": "training_images/78.bmp",
+        "x": 3,
+        "y": 109,
+        "icon_x": 15,
+        "icon_y": 15,
+        "radius": 30
+    },
+    {
+        "image": "training_images/780.bmp",
+        "x": 154,
+        "y": 88,
+        "icon_x": 22,
+        "icon_y": 35,
+        "radius": 28
+    },
+    {
+        "image": "training_images/788.bmp",
+        "x": 73,
+        "y": 118,
+        "icon_x": 35,
+        "icon_y": 17,
+        "radius": 26
+    },
+    {
+        "image": "training_images/795.bmp",
+        "x": 77,
+        "y": 133,
+        "icon_x": 23,
+        "icon_y": 13,
+        "radius": 28
+    },
+    {
+        "image": "training_images/800.bmp",
+        "x": 189,
+        "y": 157,
+        "icon_x": 34,
+        "icon_y": 34,
+        "radius": 28
+    },
+    {
+        "image": "training_images/813.bmp",
+        "x": 29,
+        "y": 52,
+        "icon_x": 13,
+        "icon_y": 32,
+        "radius": 28
+    },
+    {
+        "image": "training_images/814.bmp",
+        "x": 168,
+        "y": 57,
+        "icon_x": 21,
+        "icon_y": 13,
+        "radius": 28
+    },
+    {
+        "image": "training_images/815.bmp",
+        "x": 112,
+        "y": 167,
+        "icon_x": 35,
+        "icon_y": 17,
+        "radius": 28
+    },
+    {
+        "image": "training_images/820.bmp",
+        "x": 91,
+        "y": 113,
+        "icon_x": 37,
+        "icon_y": 13,
+        "radius": 28
+    },
+    {
+        "image": "training_images/825.bmp",
+        "x": 181,
+        "y": 178,
+        "icon_x": 35,
+        "icon_y": 32,
+        "radius": 28
+    },
+    {
+        "image": "training_images/828.bmp",
+        "x": 199,
+        "y": 10,
+        "icon_x": 34,
+        "icon_y": 17,
+        "radius": 26
+    },
+    {
+        "image": "training_images/829.bmp",
+        "x": 67,
+        "y": 66,
+        "icon_x": 15,
+        "icon_y": 17,
+        "radius": 28
+    },
+    {
+        "image": "training_images/856.bmp",
+        "x": 1,
+        "y": 97,
+        "icon_x": 21,
+        "icon_y": 11,
+        "radius": 26
+    },
+    {
+        "image": "training_images/865.bmp",
+        "x": 175,
+        "y": 98,
+        "icon_x": 35,
+        "icon_y": 19,
+        "radius": 28
+    },
+    {
+        "image": "training_images/869.bmp",
+        "x": 40,
+        "y": 10,
+        "icon_x": 20,
+        "icon_y": 15,
+        "radius": 28
+    }
+]

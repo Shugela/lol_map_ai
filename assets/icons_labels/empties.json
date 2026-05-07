@@ -1,0 +1,502 @@
+[
+    {
+        "image": "./cv/circles_detection/dataset/training_images/683.bmp",
+        "x": 183,
+        "y": 11
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/30.bmp",
+        "x": 5,
+        "y": 193
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/910.bmp",
+        "x": 198,
+        "y": 6
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/917.bmp",
+        "x": 38,
+        "y": 79
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/263.bmp",
+        "x": 99,
+        "y": 42
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/321.bmp",
+        "x": 190,
+        "y": 104
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/659.bmp",
+        "x": 98,
+        "y": 100
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/104.bmp",
+        "x": 162,
+        "y": 85
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/616.bmp",
+        "x": 99,
+        "y": 108
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/559.bmp",
+        "x": 9,
+        "y": 106
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/791.bmp",
+        "x": 143,
+        "y": 155
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1031.bmp",
+        "x": 198,
+        "y": -6
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/145.bmp",
+        "x": 88,
+        "y": 50
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/238.bmp",
+        "x": 168,
+        "y": 146
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/188.bmp",
+        "x": 36,
+        "y": 95
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/868.bmp",
+        "x": 62,
+        "y": -3
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/364.bmp",
+        "x": 75,
+        "y": 160
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/69.bmp",
+        "x": 147,
+        "y": 121
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/378.bmp",
+        "x": 95,
+        "y": 207
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/141.bmp",
+        "x": 127,
+        "y": 204
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/531.bmp",
+        "x": 151,
+        "y": 7
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/64.bmp",
+        "x": 60,
+        "y": 35
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/140.bmp",
+        "x": 54,
+        "y": 64
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/114.bmp",
+        "x": 56,
+        "y": 48
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/530.bmp",
+        "x": 102,
+        "y": 43
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/522.bmp",
+        "x": 43,
+        "y": 101
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/181.bmp",
+        "x": 147,
+        "y": 163
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/664.bmp",
+        "x": 56,
+        "y": 139
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1013.bmp",
+        "x": 205,
+        "y": 52
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1080.bmp",
+        "x": 118,
+        "y": 79
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/453.bmp",
+        "x": 169,
+        "y": 74
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/961.bmp",
+        "x": -3,
+        "y": 58
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/54.bmp",
+        "x": 25,
+        "y": 42
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/406.bmp",
+        "x": 49,
+        "y": 46
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/733.bmp",
+        "x": 186,
+        "y": 21
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/246.bmp",
+        "x": 31,
+        "y": 191
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1087.bmp",
+        "x": 151,
+        "y": 96
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/712.bmp",
+        "x": 125,
+        "y": 18
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/525.bmp",
+        "x": 58,
+        "y": 41
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/72.bmp",
+        "x": 197,
+        "y": 47
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/432.bmp",
+        "x": 161,
+        "y": 67
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/687.bmp",
+        "x": 199,
+        "y": 49
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/446.bmp",
+        "x": 109,
+        "y": 86
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/461.bmp",
+        "x": 127,
+        "y": 147
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/623.bmp",
+        "x": 39,
+        "y": 51
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/79.bmp",
+        "x": 21,
+        "y": 40
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/273.bmp",
+        "x": 35,
+        "y": 95
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/560.bmp",
+        "x": 115,
+        "y": 48
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/478.bmp",
+        "x": 150,
+        "y": 55
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/107.bmp",
+        "x": 197,
+        "y": 23
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/656.bmp",
+        "x": 96,
+        "y": 3
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1001.bmp",
+        "x": 60,
+        "y": 185
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/373.bmp",
+        "x": 152,
+        "y": 131
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/116.bmp",
+        "x": 173,
+        "y": 59
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/853.bmp",
+        "x": 187,
+        "y": 14
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1095.bmp",
+        "x": 188,
+        "y": 123
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/669.bmp",
+        "x": 114,
+        "y": 163
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1091.bmp",
+        "x": 91,
+        "y": 72
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/417.bmp",
+        "x": 44,
+        "y": 65
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/70.bmp",
+        "x": 97,
+        "y": 141
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/572.bmp",
+        "x": 102,
+        "y": 190
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/808.bmp",
+        "x": -10,
+        "y": 209
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1019.bmp",
+        "x": 165,
+        "y": 143
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/338.bmp",
+        "x": 203,
+        "y": 82
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/389.bmp",
+        "x": 190,
+        "y": 191
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/318.bmp",
+        "x": 20,
+        "y": 108
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1058.bmp",
+        "x": 160,
+        "y": 68
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/720.bmp",
+        "x": 146,
+        "y": 102
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1018.bmp",
+        "x": 194,
+        "y": 145
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/757.bmp",
+        "x": 36,
+        "y": 160
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/764.bmp",
+        "x": 85,
+        "y": 116
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/726.bmp",
+        "x": 187,
+        "y": 97
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/714.bmp",
+        "x": 191,
+        "y": 52
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/718.bmp",
+        "x": 147,
+        "y": 17
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/457.bmp",
+        "x": 50,
+        "y": 40
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/261.bmp",
+        "x": 131,
+        "y": 145
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/498.bmp",
+        "x": 163,
+        "y": 155
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/953.bmp",
+        "x": 183,
+        "y": 36
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/198.bmp",
+        "x": 119,
+        "y": 39
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/574.bmp",
+        "x": 35,
+        "y": 90
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/576.bmp",
+        "x": 139,
+        "y": 171
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/762.bmp",
+        "x": 105,
+        "y": 166
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/371.bmp",
+        "x": 60,
+        "y": 152
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/449.bmp",
+        "x": 152,
+        "y": 145
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/335.bmp",
+        "x": 188,
+        "y": 137
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/583.bmp",
+        "x": 184,
+        "y": 194
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/833.bmp",
+        "x": 136,
+        "y": 80
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/205.bmp",
+        "x": 130,
+        "y": 116
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/399.bmp",
+        "x": 107,
+        "y": 170
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/558.bmp",
+        "x": 60,
+        "y": 140
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1029.bmp",
+        "x": 167,
+        "y": 84
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/471.bmp",
+        "x": 165,
+        "y": 128
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1079.bmp",
+        "x": 165,
+        "y": 155
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/824.bmp",
+        "x": 107,
+        "y": 187
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/966.bmp",
+        "x": 126,
+        "y": 76
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/598.bmp",
+        "x": 56,
+        "y": 81
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/347.bmp",
+        "x": 59,
+        "y": 42
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/1049.bmp",
+        "x": 143,
+        "y": 81
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/621.bmp",
+        "x": 159,
+        "y": 44
+    },
+    {
+        "image": "./cv/circles_detection/dataset/training_images/881.bmp",
+        "x": 159,
+        "y": 11
+    }
+]

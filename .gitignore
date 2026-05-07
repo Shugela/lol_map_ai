@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Local data and generated artifacts
+data/
+models/
+archives/
+config/screen_minimap_roi.json
+
+# Model weights / checkpoints
+*.pth
+*.pt
+*.onnx
+
+# Archives / exports
+*.zip
+
+# Accidental local folders
+https:/
